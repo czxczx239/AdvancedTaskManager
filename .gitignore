@@ -1,0 +1,76 @@
+# ===== Visual Studio 缓存 / 用户设置 =====
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+ipch/
+*.aps
+*.ncb
+*.opendb
+*.pch
+*.tlog/
+*.lastbuildstate
+*.unsuccessfulbuild
+
+# ===== 编译输出目录 =====
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+build/
+out/
+
+# ===== 二进制文件 =====
+*.exe
+*.obj
+*.lib
+*.dll
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.res
+*.tlb
+*.ocx
+*.sys
+*.app
+*.msi
+*.msix
+*.cab
+
+# ===== 中间 / 生成文件 =====
+*.o
+*.a
+*.so
+*.dylib
+*.tmp
+*.bak
+*.cache
+*.log
+*.tlog
+*.gch
+*.ipch
+
+# ===== 系统 / 编辑器 =====
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*~
+*.swp
+.idea/
+.vscode/
+
+# ===== 本项目导出日志 =====
+ATM_ProcessList*.log
